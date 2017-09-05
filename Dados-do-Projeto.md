@@ -1,10 +1,12 @@
 # Nome do projeto:
 **Snacks(지국)**
 
-Descreva aqui o que é o jogo qual é o objetivo do jogo. Descreva a motivação do projeto e como se deu o seu processo criativo. A motivação e o processo de criação do jogo podem ser separados em subtópicos.
+Descreva aqui o que é o jogo qual é o objetivo do jogo.
+Descreva a motivação do projeto e como se deu o seu processo criativo. 
+A motivação e o processo de criação do jogo podem ser separados em subtópicos.
 
 ## Motivação:
-Feito para homenagear os artistas que gostamos
+Homenagem a artista que somos fãs
 
 ## Processo de criação do jogo:
 
