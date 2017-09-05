@@ -9,6 +9,7 @@ Feito para homenagear os artistas que gostamos
 ## Processo de criação do jogo:
 
 ## Como Jogar:
+Com o controle **direta e esquerda**, faz com que o Kook ande para pegar os salgadinhos que o Jimin joga
 
 Descrever como jogar. Coloque imagens necessárias caso seja necessário.
 
