@@ -6,7 +6,7 @@
 3. A motivação e o processo de criação do jogo podem ser separados em subtópicos.
 
 ## Motivação:
-Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o relacionamento entre os artistas.
+Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o relacionamento entre esses artistas.
 
 ## Processo de criação do jogo:
 * Como o jogo envolve artistas, ou seja pessoas publicas, usamos características que nós fazem lembrar deles no desenho, usando um estilo _chibi_. 
