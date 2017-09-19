@@ -4,6 +4,7 @@
 1. Descreva aqui o que é o jogo qual é o objetivo do jogo.
 2. Descreva a motivação do projeto e como se deu o seu processo criativo. 
 3. A motivação e o processo de criação do jogo podem ser separados em subtópicos.
+4. Descrever como jogar. Coloque imagens necessárias caso seja necessário.
 
 ## Motivação:
 Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o relacionamento entre esses artistas.
@@ -13,9 +14,9 @@ Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o rel
 * Usamos os conceitos dos álbuns desses artista pra criação artística, na influencia da palheta de cores e no estilo do background.
 
 ## Como Jogar:
-Com o controle **seta para direta** e **seta para esquerda**, faz com que o Jimin ande para pegar os salgadinhos que estão caindo para o Jungkook.
-
-Descrever como jogar. Coloque imagens necessárias caso seja necessário.
+* Com os botões do teclado **seta para direta** e **seta para esquerda**, temos o controle do Jimin(personagem principal e jogável) ande horizontalmente para recolher os salgadinhos que estão caindo para o Jungkook. 
+* O jogador deve recolher o maior número de salgadinhos antes que o tempo se esgote, entretanto deve desviar das sujeiras que estarão caindo no cenário, pois irá estragar os salgadinhos. 
+* Se for pego três sujeiras, o jogador perde toda a pontuação e dá _game over_.
 
 ## Como compilar o jogo:
 
