@@ -1,17 +1,19 @@
 # Nome do projeto:
 **Snacks(지국)**
 
-Descreva aqui o que é o jogo qual é o objetivo do jogo.
-Descreva a motivação do projeto e como se deu o seu processo criativo. 
-A motivação e o processo de criação do jogo podem ser separados em subtópicos.
+1. Descreva aqui o que é o jogo qual é o objetivo do jogo.
+2. Descreva a motivação do projeto e como se deu o seu processo criativo. 
+3. A motivação e o processo de criação do jogo podem ser separados em subtópicos.
 
 ## Motivação:
-Homenagem a artista que somos fãs
+Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o relacionamento entre os artistas.
 
 ## Processo de criação do jogo:
+* Como o jogo envolve artistas, ou seja pessoas publicas, usamos características que nós fazem lembrar deles no desenho, usando um estilo _chibi_. 
+* Usamos os conceitos dos álbuns desses artista pra criação artística, na influencia da palheta de cores e no estilo do background.
 
 ## Como Jogar:
-Com o controle **direta e esquerda**, faz com que o Kook ande para pegar os salgadinhos que o Jimin joga
+Com o controle **seta para direta** e **seta para esquerda**, faz com que o Jimin ande para pegar os salgadinhos que estão caindo para o Jungkook.
 
 Descrever como jogar. Coloque imagens necessárias caso seja necessário.
 
