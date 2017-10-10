@@ -12,11 +12,12 @@ Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o rel
 ## Processo de criação do jogo:
 * Como o jogo envolve artistas, ou seja pessoas publicas, usamos características que nós fazem lembrar deles no desenho, usando um estilo _chibi_. 
 * Usamos os conceitos dos álbuns desses artista pra criação artística, na influencia da palheta de cores e no estilo do background.
+![](https://drive.google.com/drive/folders/0BxqDTKVToLq6cU93Tlh5Q3E4VEk)
 
 ## Como Jogar:
 * Com os botões do teclado **seta para direta** e **seta para esquerda**, temos o controle do Jimin(personagem principal e jogável) ande horizontalmente para recolher os salgadinhos que estão caindo para o Jungkook. 
 * O jogador deve recolher o maior número de salgadinhos antes que o tempo se esgote, entretanto deve desviar das sujeiras que estarão caindo no cenário, pois irá estragar os salgadinhos. 
-* Se for pego três sujeiras, o jogador perde toda a pontuação e dá _game over_.
+* Se for pego três sujeiras, o jogador perde toda a pontuação e vai para a tela de _game over_.
 
 ## Como compilar o jogo:
 
