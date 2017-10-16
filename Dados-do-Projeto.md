@@ -12,7 +12,7 @@ Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o rel
 ## Processo de criação do jogo:
 * Como o jogo envolve artistas, ou seja pessoas publicas, usamos características que nós fazem lembrar deles no desenho, usando um estilo _chibi_. 
 * Usamos os conceitos dos álbuns desses artista pra criação artística, na influencia da palheta de cores e no estilo do background.
-![](https://drive.google.com/drive/folders/0BxqDTKVToLq6cU93Tlh5Q3E4VEk)
+![](https://github.com/pucspcos/projetocos2017-Snacks/blob/master/Jikook3.png)
 
 ## Como Jogar:
 * Com os botões do teclado **seta para direta** e **seta para esquerda**, temos o controle do Jimin(personagem principal e jogável) ande horizontalmente para recolher os salgadinhos que estão caindo para o Jungkook. 
