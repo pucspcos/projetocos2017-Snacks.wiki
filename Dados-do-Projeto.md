@@ -22,6 +22,7 @@ Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o rel
 * Com os botões do teclado **seta para direta** e **seta para esquerda**, temos o controle do Jimin(personagem principal e jogável) ande horizontalmente para recolher os salgadinhos que estão caindo para o Jungkook.
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Jimin_frente2.png)
 * O jogador deve recolher o maior número de salgadinhos antes que o tempo se esgote, entretanto deve desviar das sujeiras que estarão caindo no cenário, pois irá estragar os salgadinhos. 
+
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack.png)
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Paper_Ball!.png)
 * Se for pego três sujeiras, o jogador perde toda a pontuação e vai para a tela de _game over_.
