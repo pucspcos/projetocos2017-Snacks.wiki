@@ -23,8 +23,6 @@ Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o rel
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Jimin_frente2.png)
 * O jogador deve recolher o maior número de salgadinhos antes que o tempo se esgote, entretanto deve desviar das sujeiras e dos feijões que estarão caindo no cenário, pois irá estragar os salgadinhos. 
 
-![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack.png)
-
 * Se for pego as sujeiras, o jogador perde toda a pontuação que conseguiu com os salgadinhos.
 
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Paper_Ball!.png)
@@ -35,6 +33,7 @@ Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o rel
 ## Pontuações:
 
 **Salgadinho de Alga:** 2 pontos
+![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack.png)
 **Salgadinho de Batata:** 1 ponto
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack3.png)
 **Salgadinho de Mel:** 3 pontos
