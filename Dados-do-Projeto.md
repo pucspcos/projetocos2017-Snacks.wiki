@@ -34,10 +34,13 @@ Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o rel
 
 **Salgadinho de Alga:** 2 pontos
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack.png)
+
 **Salgadinho de Batata:** 1 ponto
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack3.png)
+
 **Salgadinho de Mel:** 3 pontos
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack2.png)
+
 **Salgadinho de Spicy:** 5 pontos
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack4.png)
 
