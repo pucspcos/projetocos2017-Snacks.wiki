@@ -21,11 +21,26 @@ Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o rel
 ## Como Jogar:
 * Com o **movimento do mouse**, temos o controle do Jimin(personagem principal e jogável) ande horizontalmente para recolher os salgadinhos que estão caindo para o Jungkook.
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Jimin_frente2.png)
-* O jogador deve recolher o maior número de salgadinhos antes que o tempo se esgote, entretanto deve desviar das sujeiras que estarão caindo no cenário, pois irá estragar os salgadinhos. 
+* O jogador deve recolher o maior número de salgadinhos antes que o tempo se esgote, entretanto deve desviar das sujeiras e dos feijões que estarão caindo no cenário, pois irá estragar os salgadinhos. 
 
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack.png)
+
+* Se for pego as sujeiras, o jogador perde toda a pontuação que conseguiu com os salgadinhos.
+
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Paper_Ball!.png)
-* Se for pego três sujeiras, o jogador perde toda a pontuação e vai para a tela de _game over_.
+![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Feij%C3%B5es2.png)
+
+* Se for pego três feijões, o jogador perde toda a pontuação e vai para a tela de _game over_.
+
+## Pontuações:
+
+**Salgadinho de Alga:** 2 pontos
+**Salgadinho de Batata:** 1 ponto
+![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack3.png)
+**Salgadinho de Mel:** 3 pontos
+![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack2.png)
+**Salgadinho de Spicy:** 5 pontos
+![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack4.png)
 
 ## Como compilar o jogo:
 
@@ -34,5 +49,3 @@ Indique como desenvolver e como pode ser compilado o projeto do jogo. Indique ne
 ## Novidades sobre o projeto:
 
 Indique o link do projeto no Itch IO https://itch.io.
-
-OBS: Em todo o documento pode ser incluído imagens explicativas, caso necessário.
