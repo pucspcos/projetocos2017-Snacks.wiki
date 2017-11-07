@@ -6,7 +6,7 @@
 4. Descrever como jogar. Coloque imagens necessárias caso seja necessário.
 
 ## Objetivo do Jogo:
-No jogo, o jogador controla um dos personagens, Jimin (o ruivo), e ele tem como objetivo coletar o maior numero de salgadinhos para o outro personagem, Jungkook (o moreno). Mas ele não deve pegar os papeis sujos.
+No jogo, o jogador controla um dos personagens, Jimin (o ruivo), e ele tem como objetivo coletar o maior numero de salgadinhos para o outro personagem, Jungkook (o moreno). Mas ele não deve pegar os papeis sujos e os feijões (que o ruivo odeia).
 
 ## Motivação:
 Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o relacionamento entre esses artistas.
@@ -19,7 +19,7 @@ Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o rel
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Menu_Bangtan.jpg)
 
 ## Como Jogar:
-* Com os botões do teclado **seta para direta** e **seta para esquerda**, temos o controle do Jimin(personagem principal e jogável) ande horizontalmente para recolher os salgadinhos que estão caindo para o Jungkook.
+* Com o **movimento do mouse**, temos o controle do Jimin(personagem principal e jogável) ande horizontalmente para recolher os salgadinhos que estão caindo para o Jungkook.
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Jimin_frente2.png)
 * O jogador deve recolher o maior número de salgadinhos antes que o tempo se esgote, entretanto deve desviar das sujeiras que estarão caindo no cenário, pois irá estragar os salgadinhos. 
 
