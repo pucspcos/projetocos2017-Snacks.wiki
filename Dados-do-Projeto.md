@@ -47,8 +47,8 @@ Fonte: https://www.allkpop.com/upload/2015/11/af_org/bts_1448112819_af_org.jpg
 
 ## Background do jogo:
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/FUNDO2.png)
-O background foi baseado em
-Link: https://www.youtube.com/watch?v=NnbIIXNPtPU&list=PL5hrGMysD_GusQlLU7C06Vyklhw_HjFra&index=11
+O background foi baseado em Link: 
+![](https://www.youtube.com/watch?v=NnbIIXNPtPU&list=PL5hrGMysD_GusQlLU7C06Vyklhw_HjFra&index=11)
 
 ## Como compilar o jogo:
 
