@@ -35,15 +35,19 @@ Fonte: https://www.allkpop.com/upload/2015/11/af_org/bts_1448112819_af_org.jpg
 
 **Salgadinho de Alga:** 2 pontos
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack.png)
+Fonte: https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Baseado_Snack.jpg
 
 **Salgadinho de Batata:** 1 ponto
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack3.png)
+Fonte: 
 
 **Salgadinho de Mel:** 3 pontos
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack2.png)
+Fonte: 
 
 **Salgadinho de Spicy:** 5 pontos
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack4.png)
+Fonte: 
 
 ## Background do jogo:
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/FUNDO2.png)
