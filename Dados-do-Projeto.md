@@ -10,8 +10,11 @@ Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o rel
 * Como o jogo envolve artistas, ou seja pessoas publicas, usamos características que nos fazem lembrar deles no desenho, usando um estilo _chibi_.
 
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/master/Jikook3.png)
-* Usamos os conceitos dos álbuns desses artista pra criação artística, na influencia da palheta de cores e no estilo do background.
+Fonte: https://twitter.com/bts_twt e http://pm1.narvii.com/6594/1419a9b04fd0ccbf67095bf290b1fbb81ed27a9b_hq.jpg
+
+* Usamos os conceitos dos álbuns desses artista pra criação artística, na influencia da palheta de cores e no estilo do background. Usamos principalmente as duas versões do album "The Most Beautiful Moment In Life" do BTS.
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Menu_Bangtan.jpg)
+Fonte: https://www.allkpop.com/upload/2015/11/af_org/bts_1448112819_af_org.jpg
 
 *Os itens do jogo foram desenvolvidos a partir do gosto pessoal dos artistas protagonistas do jogo. Já que o personagem de cabelos escuros é viciado em comer todos os tipos de salgadinhos (snacks), enquanto o de cabelos ruivos odeia feijão.
 
