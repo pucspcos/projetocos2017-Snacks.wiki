@@ -37,19 +37,23 @@ Fonte: https://twitter.com/bts_twt/status/626632234942906368
 
 **Salgadinho de Alga:** 2 pontos
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack.png)
-Fonte: https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Baseado_Snack.jpg
+
+Fonte: https://www.picclickimg.com/d/l400/pict/222737895111_/Seaweed-Roasted-Nori-Laver-Olive-oil-Kim-Gim-10sheets.jpg
 
 **Salgadinho de Batata:** 1 ponto
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack3.png)
-Fonte: 
+
+Fonte: https://www.picclickimg.com/d/l400/pict/263309806272_/HAITAI-Calbee-Honey-Butter-Chip-60g-1-Pack.jpg
 
 **Salgadinho de Mel:** 3 pontos
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack2.png)
-Fonte: 
+
+Fonte: https://i.pinimg.com/236x/54/da/48/54da48dfea6e37ceef9f845ef5fad4ed--travel-snacks-for-sale.jpg
 
 **Salgadinho de Spicy:** 5 pontos
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Snack4.png)
-Fonte: 
+
+Fonte: https://s1.bukalapak.com/img/130315833/w-300/Samyang_Ramen_HALAL.jpg
 
 ## Background do jogo:
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/FUNDO2.png)
