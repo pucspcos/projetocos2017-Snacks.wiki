@@ -10,6 +10,7 @@ Homenagem a artista que somos fãs, com uma pequena brincadeira envolvendo o rel
 * Como o jogo envolve artistas, ou seja pessoas publicas, usamos características que nos fazem lembrar deles no desenho, usando um estilo _chibi_.
 
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/master/Jikook3.png)
+
 Fonte: https://twitter.com/bts_twt e http://pm1.narvii.com/6594/1419a9b04fd0ccbf67095bf290b1fbb81ed27a9b_hq.jpg
 
 * Usamos os conceitos dos álbuns desses artista pra criação artística, na influencia da palheta de cores e no estilo do background. Usamos principalmente as duas versões do album "The Most Beautiful Moment In Life" do BTS.
