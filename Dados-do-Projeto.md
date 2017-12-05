@@ -22,6 +22,7 @@ Fonte: https://www.allkpop.com/upload/2015/11/af_org/bts_1448112819_af_org.jpg
 ## Como Jogar:
 * Com o **movimento do mouse**, temos o controle do Jimin(personagem principal e jogável) ande horizontalmente para recolher os salgadinhos que estão caindo para o Jungkook.
 ![](https://github.com/pucspcos/projetocos2017-Snacks/blob/Fotos/Jimin_frente2.png)
+Fonte: https://twitter.com/bts_twt/status/626632234942906368
 * O jogador deve recolher o maior número de salgadinhos antes que o tempo se esgote, entretanto deve desviar das sujeiras e dos feijões que estarão caindo no cenário, pois irá estragar os salgadinhos. 
 
 * Se for pego os feijões, o jogador perde toda a pontuação que conseguiu com os salgadinhos.
